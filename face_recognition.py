@@ -1,6 +1,6 @@
 import cv2
 
-face_capture =cv2.CascadeClassifier("C:/Users/wwwpr/AppData/Local/Programs/Python/Python313/Lib/site-packages/cv2/data/haarcascade_frontalface_default.xml")
+face_capture =cv2.CascadeClassifier(" Windows file path that points to a directory/haarcascade_frontalface_default.xml")
 
 video_capture = cv2.VideoCapture(0)
 while True:
